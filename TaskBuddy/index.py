@@ -1,6 +1,6 @@
 from groq import Groq
 from dotenv import load_dotenv
-from system_prompt import SYSTEM_PROMPT
+from TaskBuddy.system_prompt import SYSTEM_PROMPT
 
 load_dotenv()
 
